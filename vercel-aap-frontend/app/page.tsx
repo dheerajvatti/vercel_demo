@@ -225,7 +225,9 @@ export default function Home() {
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2">
               <Zap className="h-5 w-5 text-primary" />
-              <span className="text-sm font-medium text-muted-foreground font-mono">Data Engineering Quiz</span>
+              <span className="text-sm font-medium text-muted-foreground font-mono">
+                Databricks Engineering Pop Quiz
+              </span>
             </div>
             <span className="text-sm font-medium text-muted-foreground font-mono">
               {currentQuestion + 1} / {questions.length}
